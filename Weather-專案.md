@@ -2,5 +2,7 @@
 http://home.openweathermap.org
 
 在個人資訊頁可以使用 app id
+
 http://home.openweathermap.org/subscriptions
+
 http://api.openweathermap.org/data/2.5/weather?q=Taipei&APPID=a04156f6229adbb7ce4534622fe5b147
