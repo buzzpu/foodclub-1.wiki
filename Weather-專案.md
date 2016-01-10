@@ -10,3 +10,8 @@ http://api.openweathermap.org/data/2.5/weather?q=Taipei&APPID=a04156f6229adbb7ce
 ### 使用 NPM request
 
 https://www.npmjs.com/package/request
+
+
+### 將天氣 api 寫入 DB
+
+node node tools/weather.js
