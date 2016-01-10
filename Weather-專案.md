@@ -19,6 +19,8 @@ https://www.npmjs.com/package/request
 
 ### 讓程式一直在背後執行 npm forever 
 
-forever start
+sudo install forever -g
 
-forever stop
+forever start 要執行的程式
+
+forever stop 要執行的程式
