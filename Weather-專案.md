@@ -15,3 +15,10 @@ https://www.npmjs.com/package/request
 ### 將天氣 api 寫入 DB
 
 <terminal> node tools/weather.js
+
+
+### 讓程式一直在背後執行 npm forever 
+
+forever start
+
+forever stop
