@@ -6,3 +6,7 @@ http://home.openweathermap.org
 http://home.openweathermap.org/subscriptions
 
 http://api.openweathermap.org/data/2.5/weather?q=Taipei&APPID=a04156f6229adbb7ce4534622fe5b147
+
+### 使用 NPM request
+
+https://www.npmjs.com/package/request
